@@ -1,10 +1,10 @@
 ---
 id: task-001
 title: Install Sanity and WebTUI dependencies
-status: In Progress
+status: Done
 assignee: []
 created_date: '2025-11-07 03:20'
-updated_date: '2025-11-07 03:25'
+updated_date: '2025-11-07 03:26'
 labels:
   - dependencies
   - setup
