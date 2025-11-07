@@ -1,10 +1,10 @@
 ---
 id: task-002
 title: Copy Sanity configuration and schemas from TanStack project
-status: In Progress
+status: Done
 assignee: []
 created_date: '2025-11-07 03:20'
-updated_date: '2025-11-07 03:30'
+updated_date: '2025-11-07 03:33'
 labels:
   - sanity
   - configuration
