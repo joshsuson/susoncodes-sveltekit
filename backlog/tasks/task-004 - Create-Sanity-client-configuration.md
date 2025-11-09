@@ -1,9 +1,10 @@
 ---
 id: task-004
 title: Create Sanity client configuration
-status: To Do
+status: In Progress
 assignee: []
 created_date: '2025-11-07 03:20'
+updated_date: '2025-11-09 14:18'
 labels:
   - sanity
   - configuration
