@@ -1,9 +1,10 @@
 ---
 id: task-011
 title: Create projects listing page with Sanity data
-status: To Do
+status: Done
 assignee: []
 created_date: '2025-11-07 03:20'
+updated_date: '2025-11-09 19:38'
 labels:
   - routing
   - data-fetching
