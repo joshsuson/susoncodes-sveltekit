@@ -1,9 +1,10 @@
 ---
 id: task-009
 title: Create homepage with Sanity data fetching
-status: To Do
+status: Done
 assignee: []
 created_date: '2025-11-07 03:20'
+updated_date: '2025-11-09 19:22'
 labels:
   - routing
   - data-fetching
