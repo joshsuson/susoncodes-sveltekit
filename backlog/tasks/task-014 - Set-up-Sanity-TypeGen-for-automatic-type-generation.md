@@ -1,9 +1,10 @@
 ---
 id: task-014
 title: Set up Sanity TypeGen for automatic type generation
-status: To Do
+status: In Progress
 assignee: []
 created_date: '2025-11-09 15:19'
+updated_date: '2025-11-09 17:32'
 labels:
   - sanity
   - typescript
