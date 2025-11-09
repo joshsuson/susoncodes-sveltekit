@@ -1,10 +1,10 @@
 ---
 id: task-005
 title: Create SanityStudio component for embedded studio
-status: In Progress
+status: Done
 assignee: []
 created_date: '2025-11-07 03:20'
-updated_date: '2025-11-09 15:08'
+updated_date: '2025-11-09 15:10'
 labels:
   - sanity
   - components
@@ -34,4 +34,7 @@ Build the Svelte component to embed Sanity Studio:
 - [ ] #6 Accepts config as prop
 - [ ] #7 Type check passes with no errors
 - [ ] #8 No React dependencies required
+
+- [ ] #9 Created /admin/[...path] route that renders the SanityStudio component
+- [ ] #10 Admin route properly imports and uses the Sanity config
 <!-- AC:END -->
