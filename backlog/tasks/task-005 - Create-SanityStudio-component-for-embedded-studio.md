@@ -1,10 +1,10 @@
 ---
 id: task-005
 title: Create SanityStudio component for embedded studio
-status: Done
+status: In Progress
 assignee: []
 created_date: '2025-11-07 03:20'
-updated_date: '2025-11-09 15:05'
+updated_date: '2025-11-09 15:08'
 labels:
   - sanity
   - components
