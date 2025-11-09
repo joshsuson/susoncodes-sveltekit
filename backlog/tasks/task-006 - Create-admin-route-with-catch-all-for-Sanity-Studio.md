@@ -1,9 +1,10 @@
 ---
 id: task-006
 title: Create admin route with catch-all for Sanity Studio
-status: To Do
+status: Done
 assignee: []
 created_date: '2025-11-07 03:20'
+updated_date: '2025-11-09 15:17'
 labels:
   - sanity
   - routing
