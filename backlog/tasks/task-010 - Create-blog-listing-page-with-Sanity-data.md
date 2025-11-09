@@ -1,9 +1,10 @@
 ---
 id: task-010
 title: Create blog listing page with Sanity data
-status: To Do
+status: Done
 assignee: []
 created_date: '2025-11-07 03:20'
+updated_date: '2025-11-09 19:26'
 labels:
   - routing
   - data-fetching
