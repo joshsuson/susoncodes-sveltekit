@@ -1,10 +1,10 @@
 ---
 id: task-005
 title: Create SanityStudio component for embedded studio
-status: In Progress
+status: Done
 assignee: []
 created_date: '2025-11-07 03:20'
-updated_date: '2025-11-09 14:27'
+updated_date: '2025-11-09 15:05'
 labels:
   - sanity
   - components
@@ -23,3 +23,15 @@ Build the Svelte component to embed Sanity Studio:
 - Add full-height styling for studio container
 - Accept config as prop
 <!-- SECTION:DESCRIPTION:END -->
+
+## Acceptance Criteria
+<!-- AC:BEGIN -->
+- [ ] #1 Created src/lib/components/SanityStudio.svelte
+- [ ] #2 Used renderStudio() from Sanity package (not React Studio component)
+- [ ] #3 Mounted in onMount() lifecycle
+- [ ] #4 Added required meta tags (viewport, robots, referrer)
+- [ ] #5 Added full-height styling for studio container
+- [ ] #6 Accepts config as prop
+- [ ] #7 Type check passes with no errors
+- [ ] #8 No React dependencies required
+<!-- AC:END -->
