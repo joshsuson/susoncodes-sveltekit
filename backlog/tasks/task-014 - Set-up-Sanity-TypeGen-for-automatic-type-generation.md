@@ -1,10 +1,10 @@
 ---
 id: task-014
 title: Set up Sanity TypeGen for automatic type generation
-status: In Progress
+status: Done
 assignee: []
 created_date: '2025-11-09 15:19'
-updated_date: '2025-11-09 17:32'
+updated_date: '2025-11-09 17:40'
 labels:
   - sanity
   - typescript
@@ -33,11 +33,11 @@ Based on TanStack project structure at ~/development/susoncodes-tanstack
 
 ## Acceptance Criteria
 <!-- AC:BEGIN -->
-- [ ] #1 sanity-typegen.json configuration file created with correct paths
-- [ ] #2 schema.json extracted to src/lib/sanity/schema.json
-- [ ] #3 sanity.queries.ts created with defineQuery examples
-- [ ] #4 sanity.types.ts generated successfully
-- [ ] #5 Package.json includes typegen:extract and typegen:generate scripts
-- [ ] #6 Type inference works automatically with client.fetch()
-- [ ] #7 No TypeScript errors after running typegen
+- [x] #1 sanity-typegen.json configuration file created with correct paths
+- [x] #2 schema.json extracted to src/lib/sanity/schema.json
+- [x] #3 sanity.queries.ts created with defineQuery examples
+- [x] #4 sanity.types.ts generated successfully
+- [x] #5 Package.json includes typegen:extract and typegen:generate scripts
+- [x] #6 Type inference works automatically with client.fetch()
+- [x] #7 No TypeScript errors after running typegen
 <!-- AC:END -->
