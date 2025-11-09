@@ -1,9 +1,10 @@
 ---
 id: task-008
 title: Migrate Logo and Card components to Svelte
-status: To Do
+status: Done
 assignee: []
 created_date: '2025-11-07 03:20'
+updated_date: '2025-11-09 19:06'
 labels:
   - components
   - migration
