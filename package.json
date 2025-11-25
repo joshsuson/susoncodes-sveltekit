@@ -11,11 +11,15 @@
 		"check": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json",
 		"check:watch": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json --watch",
 		"format": "prettier --write .",
-		"lint": "prettier --check . && eslint ."
+		"lint": "prettier --check . && eslint .",
+		"typegen:extract": "sanity schema extract --path ./src/lib/sanity/schema.json",
+		"typegen:generate": "sanity typegen generate",
+		"typegen": "npm run typegen:extract && npm run typegen:generate"
 	},
 	"devDependencies": {
 		"@eslint/compat": "^1.4.0",
 		"@eslint/js": "^9.38.0",
+		"@rollup/rollup-darwin-x64": "^4.53.3",
 		"@sveltejs/adapter-auto": "^7.0.0",
 		"@sveltejs/kit": "^2.47.1",
 		"@sveltejs/vite-plugin-svelte": "^6.2.1",
@@ -35,5 +39,20 @@
 		"typescript": "^5.9.3",
 		"typescript-eslint": "^8.46.1",
 		"vite": "^7.1.10"
+	},
+	"optionalDependencies": {
+		"@rollup/rollup-darwin-arm64": "4.53.3"
+	},
+	"dependencies": {
+		"@sanity/client": "^7.12.1",
+		"@sanity/vision": "^4.14.1",
+		"@webtui/css": "^0.1.5",
+		"@webtui/theme-vitesse": "^0.0.1",
+		"classnames": "^2.5.1",
+		"groq": "^4.14.2",
+		"lucide-svelte": "^0.552.0",
+		"marked": "^17.0.1",
+		"sanity": "^4.14.1",
+		"sanity-plugin-markdown": "^6.0.0"
 	}
 }

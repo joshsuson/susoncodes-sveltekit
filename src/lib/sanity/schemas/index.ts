@@ -1,0 +1,7 @@
+export { homePageType } from './homePage'
+export { factCategoriesType } from './factCategories'
+export { factsAboutMeType } from './factsAboutMe'
+export { aboutMeType } from './aboutMe'
+export { blogType } from './blog'
+export { projectsType } from './projects'
+export { technologiesType } from './technologies'

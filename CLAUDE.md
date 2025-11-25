@@ -2,6 +2,10 @@
 
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
+## Project Context
+
+This SvelteKit project is being migrated from a TanStack Start project located at `~/development/susoncodes-tanstack`. When implementing features, refer to the TanStack project for reference implementations, patterns, and configuration.
+
 <!-- BACKLOG.MD MCP GUIDELINES START -->
 
 <CRITICAL_INSTRUCTION>
